@@ -8,9 +8,7 @@ export function SiteFooter() {
       <Container className="py-14">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-6">
           <div className="lg:col-span-2">
-            <span className="font-serif text-xl font-bold text-white">
-              {siteConfig.shortName}
-            </span>
+            <img src="/logo-placeholder.svg" alt={siteConfig.name} className="h-10 w-auto brightness-0 invert opacity-90" />
             <p className="mt-3 text-sm text-stone-300 max-w-xs">
               {siteConfig.description}
             </p>

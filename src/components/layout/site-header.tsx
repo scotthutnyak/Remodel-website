@@ -26,12 +26,12 @@ export function SiteHeader() {
       </div>
 
       <Container className="flex items-center justify-between py-4">
-        <Link href="/" className="flex flex-col leading-tight">
-          <span className="font-serif text-xl sm:text-2xl font-bold text-ink">
-            {siteConfig.shortName}
-          </span>
-          <span className="text-xs tracking-wide text-stone-300 uppercase hidden sm:block">
-            {siteConfig.tagline}
+        <Link href="/" className="flex items-center gap-3">
+          <img src="/logo-placeholder.svg" alt={siteConfig.name} className="h-10 w-auto sm:h-12" />
+          <span className="hidden xl:flex flex-col leading-tight">
+            <span className="text-xs tracking-wide text-stone-300 uppercase">
+              {siteConfig.tagline}
+            </span>
           </span>
         </Link>
 
