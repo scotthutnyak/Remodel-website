@@ -8,6 +8,10 @@ export const siteConfig = {
   phone: "(555) 555-5555",
   phoneHref: "tel:+15555555555",
   email: "info@houseofgranite.com",
+  // Where form-submission notifications actually get sent. Until a domain is
+  // verified in Resend, sandbox sending only works to the account owner's own
+  // address — set this to the business's real inbox once that's done.
+  notificationEmail: "scotthutnyak@gmail.com",
   address: {
     street: "123 Main St",
     city: "Your City",

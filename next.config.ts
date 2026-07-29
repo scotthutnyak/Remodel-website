@@ -8,6 +8,11 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "cdn.sanity.io" },
     ],
   },
+  experimental: {
+    serverActions: {
+      bodySizeLimit: "80mb",
+    },
+  },
 };
 
 export default nextConfig;

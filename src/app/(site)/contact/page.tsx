@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { PageHero } from "@/components/marketing/page-hero";
 import { Container } from "@/components/ui/container";
 import { Button } from "@/components/ui/button";
+import { ContactForm } from "@/components/forms/contact-form";
 import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
@@ -67,6 +68,12 @@ export default function ContactPage() {
               loading="lazy"
             />
           </div>
+        </Container>
+      </section>
+      <section className="pb-20">
+        <Container className="max-w-2xl">
+          <h2 className="font-serif text-2xl font-bold text-ink mb-6">Send Us a Message</h2>
+          <ContactForm />
         </Container>
       </section>
     </>
